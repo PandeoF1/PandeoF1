@@ -1,5 +1,5 @@
 # Hi, there ! 👋
-I'm @PandeoF1 (Nard Théo) passionate of DevOps and programming since 2016, currently at [42 Lyon](https://www.42lyon.fr/) (tnard) and in apprenticeship at [IT-D](https://fr.it-development.com/)
+I'm @PandeoF1 (Nard Théo) passionate of DevOps and programming since 2016, currently at Michelin (via CGI)
 
 ---
 
